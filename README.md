@@ -1,5 +1,7 @@
 # kakao-agent-router
 
+> **EN:** KakaoTalk bot router: owner-only tool calls for an AI agent, plus a chat interview that adds new Hermes skills or Python plugins.
+
 카카오톡 방에서 **주인이 AI 에이전트에게 일을 시키고(툴콜)**, **채팅 인터뷰로 봇에 새 기능을 추가**하는 최소 라우터.
 Python 표준 라이브러리만 쓰는 파일 두 개(`router.py`, `transport.py`)로 이루어져 있다.
 
