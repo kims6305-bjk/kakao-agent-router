@@ -107,4 +107,4 @@ python3 tests/test_router.py
 
 ## 라이선스
 
-MIT
+소스 공개·비상업 라이선스 — [LICENSE](LICENSE)·[NOTICE](NOTICE) 참고. GitHub 포크·PR은 환영하며, 상업 이용과 포크 밖 재배포는 사전 서면 허락이 필요합니다. 2026-12-05 이전에 받은 사본은 MIT가 유지됩니다.
